@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>安和进销存软件 - 隐私政策</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #f9f9f9;
+        }
+        .container {
+            background: #fff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        h1 {
+            font-size: 28px;
+            color: #111;
+            border-bottom: 2px solid #0078d4;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            font-size: 20px;
+            color: #0078d4;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+        p, li {
+            font-size: 15px;
+            color: #444;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .footer {
+            margin-top: 40px;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+            font-size: 13px;
+            color: #777;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>安和进销存软件 隐私政策</h1>
+    <p><strong>最新更新日期：</strong>2026年5月21日</p>
+    
+    <p>本隐私政策适用于由我们（以下简称“本软件”或“开发者”）开发并分发的桌面应用程序<strong>《安和进销存软件》</strong>。我们非常重视用户的隐私和个人信息保护。本政策旨在向您清晰地阐述我们在您使用本软件时如何处理相关数据。</p>
+    
+    <p><strong>核心原则摘要：</strong>本软件是一款本地运行的业务管理工具。您的所有业务数据（包括但不限于库存、商品、客户资料、财务账目）均完全存储在您的本地设备中，我们不会收集、上传或偷窥您的任何商业及个人数据。</p>
+
+    <h2>1. 我们如何收集和使用信息</h2>
+    <h3>1.1 用户输入的业务数据</h3>
+    <p>您在使用本软件过程中输入的进销存数据、客户信息、供应商信息、库存记录和财务报表等，属于您的私有商业数据。<strong>这些数据完全保存在您本地的 Firebird 数据库文件中</strong>（即软件目录或系统指定目录下的数据文件），本软件不具备任何向开发者或第三方服务器自动同步、上传这些业务数据的逻辑。</p>
+    
+    <h3>1.2 本地运行日志</h3>
+    <p>为了保障软件的稳定运行及故障排查，本软件会在您的本地设备上生成运行日志文件（如 <code>app.log</code>、<code>firebird.log</code>）。这些日志仅记录软件的系统运行状态、数据库连接状态和底层报错信息，不包含您的账户密码或核心业务明细。这些日志完全存储在您的本地磁盘，除非您在遇到问题时主动向开发者提供，否则我们无法获取这些日志。</p>
+
+    <h2>2. 设备权限的使用</h2>
+    <p>为了实现进销存软件的标准功能，本软件可能会在运行时申请以下合理的系统权限：</p>
+    <ul>
+        <li><strong>文件读写权限（存储权限）：</strong>用于读取软件运行依赖的 DLL 组件、国际化数据，以及读写本地数据库文件、执行数据备份（通过 <code>gbak.exe</code>）和恢复操作。</li>
+        <li><strong>网络访问权限：</strong>（如适用）仅用于软件的版本更新检查、正版激活码验证。本软件绝不会利用网络权限在后台秘密传输用户的业务数据。</li>
+    </ul>
+
+    <h2>3. 数据的存储与安全</h2>
+    <ul>
+        <li><strong>存储位置：</strong>所有数据均为本地存储。数据的安全性完全取决于您个人对计算机设备、软件安装目录以及备份文件的管理。</li>
+        <li><strong>安全建议：</strong>鉴于进销存数据对您的商业经营至关重要，建议您定期使用软件自带的备份功能，妥善保管备份文件，并防止设备未经授权被他人物理接触。</li>
+    </ul>
+
+    <h2>4. 第三方服务与SDK</h2>
+    <p>本软件未集成任何第三方的广告、数据分析、追踪或用户行为统计 SDK。软件运行依赖的加密库（如 <code>libcrypto</code>）和 UI 库（ICU 国际化组件）均为本地静态或动态链接库，不具备独立联网收集信息的功能。</p>
+
+    <h2>5. 隐私政策的更新</h2>
+    <p>随着软件功能的迭代或法律法规的变化，我们可能会适时修订本隐私政策。任何修订都会在软件更新说明或本页面上发布。建议您定期查看本页面以了解最新条款。</p>
+
+    <h2>6. 联系我们</h2>
+    <p>如果您对本隐私政策、本软件的数据处理方式有任何疑问、意见或建议，请通过以下方式与我们联系：</p>
+    <ul>
+		<li><strong>开发者：郴州市长坪科技有限公司</strong> </li>
+		<li><strong>开发者电话：18175731075</strong> </li>
+		<li><strong>开发者QQ：76185082</strong> </li>
+        <li><strong>开发者电子邮箱：</strong> <span style="color: #0078d4;">tannancun@outlook.com</span></li>
+        <li><strong>官方联系地址：</strong> 下湄桥街道南岭大道21号华康.阳光佳苑#21栋</li>
+    </ul>
+
+    <div class="footer">
+        © 2026 郴州市长坪科技有限公司. 保留所有权利。
+    </div>
+</div>
+
+</body>
+</html>
